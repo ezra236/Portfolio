@@ -1,0 +1,136 @@
+/* ProjectsSection.module.css */
+.projectsGrid {
+  display: grid;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.projectsGrid.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.projectCard {
+  display: flex;
+  background: #f5f0e8;
+  overflow: hidden;
+  box-shadow: 0 5px 25px rgba(93, 73, 56, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #e2d6c5;
+  border-left: 4px solid #c9b8a2;
+}
+
+.projectCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(93, 73, 56, 0.15);
+}
+
+.imageContainer {
+  flex: 1;
+  min-width: 300px;
+  max-height: 400px;
+  overflow: hidden;
+  border-right: 1px solid #e2d6c5;
+}
+
+.projectImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.projectCard:hover .projectImage {
+  transform: scale(1.03);
+}
+
+.content {
+  flex: 1;
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.content h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.2rem;
+  color: #5d4938;
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+.content h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 50px;
+  height: 2px;
+  background: #c9b8a2;
+}
+
+.content p {
+  color: #7a6857;
+  line-height: 1.7;
+  margin-bottom: 1.8rem;
+}
+
+.techStack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.techPill {
+  background: #e2d6c5;
+  color: #5d4938;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.2s ease;
+}
+
+.techPill:hover {
+  background: #d4c4ac;
+  color: #fff;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .projectCard {
+    flex-direction: column;
+  }
+  
+  .imageContainer {
+    min-width: 100%;
+    height: 300px;
+    border-right: none;
+    border-bottom: 1px solid #e2d6c5;
+  }
+}
+
+@media (max-width: 600px) {
+  .projectsGrid {
+    gap: 2.5rem;
+  }
+  
+  .content {
+    padding: 1.8rem;
+  }
+  
+  .content h2 {
+    font-size: 1.6rem;
+  }
+  
+  .pageHeader h1 {
+    font-size: 2.3rem;
+  }
+}

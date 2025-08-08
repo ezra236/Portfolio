@@ -1,0 +1,256 @@
+/* contact.module.css */
+.contactPage {
+  background-color: #fbf7f0;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #4a3c31;
+}
+
+.contactContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+.contactHeader {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #d9c7a8;
+}
+
+.contactHeader h1 {
+  font-size: 2.8rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  color: #5d4b33;
+}
+
+.contactHeader p {
+  font-size: 1.25rem;
+  color: #8c7a65;
+  margin-top: 0.5rem;
+}
+
+.contactContent {
+  display: flex;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.contactForm {
+  flex: 1;
+  min-width: 300px;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border: 1px solid #e0d5c3;
+  box-shadow: 0 2px 8px rgba(140, 122, 101, 0.08);
+}
+
+.contactInfo {
+  flex: 1;
+  min-width: 300px;
+}
+
+.formGroup {
+  margin-bottom: 1.8rem;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 0.6rem;
+  color: #5d4b33;
+  font-weight: 500;
+  font-size: 1rem;
+  letter-spacing: 0.2px;
+}
+
+.formInput, .formTextarea {
+  width: 100%;
+  padding: 1rem;
+  background-color: #faf6f0;
+  border: 1px solid #d4c8b5;
+  box-sizing: border-box;
+  color: #5d4b33;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.formInput:focus, .formTextarea:focus {
+  outline: none;
+  border-color: #b8a38d;
+  background-color: #fffefb;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.formTextarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.submitButton {
+  background-color: #a9927d;
+  color: #fff;
+  border: none;
+  padding: 1rem 2.5rem;
+  font-size: 1.05rem;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: block;
+  width: 100%;
+  box-shadow: 0 2px 4px rgba(140, 122, 101, 0.15);
+}
+
+.submitButton:hover {
+  background-color: #8c7a65;
+  box-shadow: 0 3px 6px rgba(140, 122, 101, 0.2);
+}
+
+.infoCard {
+  background-color: #ffffff;
+  padding: 2.5rem;
+  border: 1px solid #e0d5c3;
+  height: 100%;
+  box-shadow: 0 2px 8px rgba(140, 122, 101, 0.08);
+}
+
+.infoCard h2 {
+  color: #5d4b33;
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid #e0d5c3;
+}
+
+.infoItem {
+  margin-bottom: 2rem;
+}
+
+.infoItem h3 {
+  color: #8c7a65;
+  margin-bottom: 0.4rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+.infoItem p {
+  color: #5d4b33;
+  line-height: 1.6;
+  font-size: 1.05rem;
+}
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalBox {
+  background: #fbf7f0;
+  padding: 30px 40px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  border: 1px solid #d9c7a8;
+}
+
+.modalBox p {
+  font-size: 1.4rem;
+  margin-bottom: 2rem;
+  color: #5d4b33;
+  font-weight: 500;
+}
+
+.modalButton {
+  background-color: #a9927d;
+  color: white;
+  border: none;
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.modalButton:hover {
+  background-color: #8c7a65;
+}
+
+@media (max-width: 1024px) {
+  .contactContent {
+    gap: 2rem;
+  }
+  
+  .contactHeader h1 {
+    font-size: 2.4rem;
+  }
+  
+  .infoCard {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .contactContent {
+    flex-direction: column;
+  }
+  
+  .contactHeader h1 {
+    font-size: 2.1rem;
+  }
+  
+  .contactHeader p {
+    font-size: 1.1rem;
+  }
+  
+  .contactForm {
+    padding: 1.2rem;
+  }
+  
+  .infoCard {
+    padding: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contactHeader h1 {
+    font-size: 1.8rem;
+  }
+  
+  .contactHeader p {
+    font-size: 1rem;
+  }
+  
+  .infoCard {
+    padding: 1.5rem;
+  }
+  
+  .formGroup {
+    margin-bottom: 1.4rem;
+  }
+  
+  .modalBox {
+    padding: 25px 30px;
+    width: 90%;
+  }
+  
+  .modalBox p {
+    font-size: 1.2rem;
+  }
+}

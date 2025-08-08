@@ -1,0 +1,263 @@
+.navbar {
+  background-color: var(--light-brown);
+  border-bottom: 1px solid var(--medium-brown);
+  padding: 1.5rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  transition: var(--transition);
+}
+
+
+
+.navContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: var(--darker-brown);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logoAccent {
+  color: var(--accent);
+}
+
+.navLinks {
+  display: flex;
+  gap: 2.5rem;
+}
+
+.navLink {
+  position: relative;
+  font-weight: 500;
+  color: var(--darker-brown);
+  text-decoration: none;
+  transition: var(--transition);
+  padding: 0.5rem 0;
+}
+
+.linkText {
+  position: relative;
+}
+
+.linkText::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--accent);
+  transition: var(--transition);
+}
+
+.navLink:hover .linkText::after,
+.navLink:focus .linkText::after {
+  width: 100%;
+}
+
+.navLink:hover {
+  color: var(--accent);
+}
+
+/* Hamburger Menu */
+.menuButton {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  width: 30px;
+  height: 25px;
+  position: relative;
+  z-index: 10;
+}
+
+.bar {
+  position: absolute;
+  width: 100%;
+  height: 3px;
+  background-color: var(--darker-brown);
+  border-radius: 2px;
+  transition: var(--transition);
+}
+
+.bar:nth-child(1) {
+  top: 0;
+}
+
+.bar:nth-child(2) {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.bar:nth-child(3) {
+  bottom: 0;
+}
+
+.menuButton.active .bar:nth-child(1) {
+  top: 50%;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.menuButton.active .bar:nth-child(2) {
+  opacity: 0;
+}
+
+.menuButton.active .bar:nth-child(3) {
+  bottom: 50%;
+  transform: translateY(50%) rotate(-45deg);
+}
+
+/* Footer */
+.footer {
+  background-color: var(--light-brown);
+  border-top: 1px solid var(--medium-brown);
+  padding: 4rem 0 2rem;
+  color: var(--darker-brown);
+}
+
+.footerContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.footerContent {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 3rem;
+}
+
+.brand {
+  max-width: 300px;
+}
+
+.tagline {
+  margin-top: 0.5rem;
+  font-style: italic;
+  color: var(--dark-brown);
+}
+
+.socialLinks {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.socialLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: var(--medium-brown);
+  color: var(--darker-brown);
+  border-radius: 50%;
+  transition: var(--transition);
+  font-size: 1.2rem;
+}
+
+.socialLink:hover {
+  background-color: black;
+  transform: translateY(-3px);
+  color: white;
+}
+
+.footerBottom {
+  border-top: 1px solid var(--medium-brown);
+  padding-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.legalLinks {
+  display: flex;
+  gap: 1rem;
+}
+
+.legalLinks a {
+  color: var(--dark-brown);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.legalLinks a:hover {
+  color: var(--accent);
+}
+
+.divider {
+  color: var(--medium-brown);
+}
+
+/* Responsive Styles */
+@media (max-width: 992px) {
+  .navLinks {
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .menuButton {
+    display: block;
+    margin-right: 20px;
+  }
+  
+  .navLinks {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 70%;
+    height: 100vh;
+    background-color: var(--light-brown);
+    flex-direction: column;
+    padding: 7rem 2rem 2rem;
+    border-left: 1px solid var(--medium-brown);
+    transition: right 0.4s ease;
+    box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+    gap: 1.5rem;
+    z-index: 5;
+  }
+  
+  .navLinks.active {
+    right: 0;
+  }
+
+  .footerContent {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .socialLinks {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .navContainer {
+    padding: 0 1.5rem;
+  }
+  
+  .navLinks {
+    width: 85%;
+  }
+
+  .footerBottom {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}

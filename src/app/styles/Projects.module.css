@@ -1,0 +1,28 @@
+/* Projects.module.css */
+.projectsPage {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #f9f5f0, #f0e6d8);
+  padding: 4rem 1rem 6rem;
+}
+
+.pageHeader {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 4rem;
+  padding: 2rem 0;
+  border-bottom: 1px solid #d4c4ac;
+}
+
+.pageHeader h1 {
+  font-size: 2.8rem;
+  color: #5d4938;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+}
+
+.pageHeader p {
+  font-size: 1.2rem;
+  color: #8c7a67;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
